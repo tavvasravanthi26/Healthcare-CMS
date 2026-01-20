@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor</title>
+</head>
+<body>
+    <h1>Doctor Details</h1>
+    <input type="text"id="search"placeholder="Search name or specialization">
+    <select id="Department">
+        <option value="">All Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="General">General</option>
+    </select>
+    <div id="Doctors">
+        <div class="doctor"doctor-dept="Cardiology">
+            <p>Name:Dr.Smrithi</p>
+            <p>Specialization:Cardiology</p>
+            <p>Experience:10 years</p>
+            <p>Status:Available</p>
+        </div>
+        <hr>
+        <div class="doctor"doctor-dept="Neurology">
+            <p>Name:Dr.Kumar</p>
+            <p>Specialization:Neurology</p>
+            <p>Experience:15 years</p>
+            <p>Status:Available</p>
+        </div>
+        <hr>
+        <div class="doctor"doctor-dept="Othopedics">
+            <p>Name:Dr.Ridhi</p>
+            <p>Specialization:Othopedics</p>
+            <p>Experience:12 years</p>
+            <p>Status:Not Available</p>
+        </div>
+    </div>
+</body>
+</html>
